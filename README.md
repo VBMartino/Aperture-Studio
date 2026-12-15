@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="images/logo-on-dark.png">
-    <img src="images/logo-on-light.png" alt="Iridia Studio" width="460">
+    <img src="images/logo-on-light.png" alt="Aperture Studio" width="460">
   </picture>
 </p>
 
@@ -11,14 +11,14 @@
 </p>
 
 <p align="center">
-  <img src="images/splash.png" alt="Iridia Studio start-up screen" width="720">
+  <img src="images/splash.png" alt="Aperture Studio start-up screen" width="720">
 </p>
 
 ---
 
 ## What it is
 
-Iridia Studio is a Windows app for video creators who film a lot and edit later. It takes a day of filming
+Aperture Studio is a Windows app for video creators who film a lot and edit later. It takes a day of filming
 (camera cards, phones, folders) and turns it into footage that's ready to edit:
 
 1. **Bring it in safely.** Every file is copied and checked byte for byte (SHA-256), so a bad card or cable is
@@ -45,11 +45,11 @@ Everything runs on your own computer: your footage never leaves it.
 - **Local AI:** transcription and picture understanding run on your PC; no cloud, no uploads.
 - **Backlog mode:** make the space-saving masters now and sort them later, without encoding twice.
 - **Gentle updates:** small downloads that never install in the middle of a job, and you choose when.
-- **Light and dark themes.**
+- **Light and dark themes**, in the Aperture design.
 
 ## Status
 
-Iridia Studio is in **private preview** and isn't available for download yet. This page will say when and where
+Aperture Studio is in **private preview** and isn't available for download yet. This page will say when and where
 it can be installed.
 
 ## More
@@ -61,11 +61,11 @@ it can be installed.
   <img src="images/intro-1.png" alt="" width="32%">
   <img src="images/intro-2.png" alt="" width="32%">
   <img src="images/intro-3.png" alt="" width="32%">
-  <br><sub>The start-up intro: the Helios Labs mark opens into the Iridia Studio iris.</sub>
+  <br><sub>The start-up intro: the Helios Labs mark opens into the Aperture Studio iris.</sub>
 </p>
 
 ---
 
-<sub>© 2026 Helios Labs and Nita’s Fluid Woodworks LLC. All rights reserved. Iridia Studio and the Iridia Studio
+<sub>© 2026 Helios Labs and Nita’s Fluid Woodworks LLC. All rights reserved. Aperture Studio and the Aperture Studio
 iris are trademarks of their owners. This repository holds information about the product only; it contains no
 source code.</sub>

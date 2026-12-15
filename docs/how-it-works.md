@@ -1,4 +1,4 @@
-# How Iridia Studio works
+# How Aperture Studio works
 
 [← Back](../README.md)
 
